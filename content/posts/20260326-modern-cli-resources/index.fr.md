@@ -16,11 +16,7 @@ toc: true
 
 **Cet article a été ébauché avec l'aide d'une IA et édité par un humain (moi), mais chaque outil listé ici est un outil que j'utilise vraiment au quotidien. Ils sortent tous de l'`history` de mon shell.**
 
-Coder avec l'IA, c'est parti pour durer, et j'adore ça. Mais comme l'écrivait John Naughton [dans le Guardian](https://www.theguardian.com/technology/2025/mar/16/ai-software-coding-programmer-expertise-jobs-threat), on n'a peut-être plus besoin de code pour être programmeur, **on a toujours besoin d'expertise**. Une bonne partie de cette expertise n'a rien de glamour : savoir se débrouiller dans un terminal. Comme un bricoleur qui garde un tournevis à côté de ses outils électriques, tout développeur a besoin des fondamentaux de la ligne de commande. Pipes, fichiers et flux de texte ont traversé les décennies parce qu'ils sont composables et universels.
-
-C'est aussi ce sur quoi les LLM s'appuient : le terminal est la plus ancienne interface d'appel d'outils que nous ayons, et la conférence de Rémi Louf [AI needs its Unix moment](https://www.youtube.com/watch?v=AFUww-Df0C4) propose même de traiter les LLM comme des outils en ligne de commande, une piste que je trouve prometteuse. **Une maison a toujours besoin de fondations solides, et ces fondations, c'est la ligne de commande moderne.** Je suppose que c'est pour ça qu'[OpenAI a racheté Astral](https://www.bloomberg.com/news/articles/2026-03-19/openai-to-acquire-python-startup-astral-expanding-push-into-coding), l'entreprise derrière uv et Ruff, pour bâtir l'outillage autour de Codex.
-
-Voici les outils qui rendent mon travail quotidien plus fluide, avec Claude Code à la fin.
+Coder avec l'IA, c'est parti pour durer, et j'adore ça. Mais le terminal est la plus ancienne interface d'appel d'outils que nous ayons, et c'est sur lui que s'appuient les agents de code. La conférence de Rémi Louf [AI needs its Unix moment](https://www.youtube.com/watch?v=AFUww-Df0C4) propose même de traiter les LLM comme des outils en ligne de commande. Bien le connaître reste donc payant. Voici ce que j'utilise.
 
 ## Émulateurs de terminal
 

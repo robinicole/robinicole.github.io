@@ -12,11 +12,7 @@ toc: true
 
 **This article was drafted with AI and edited by a human (me), but every tool listed here is one I actually use daily. They all come from my shell `history`.**
 
-AI coding is here to stay, and I love it. But as John Naughton [wrote in the Guardian](https://www.theguardian.com/technology/2025/mar/16/ai-software-coding-programmer-expertise-jobs-threat), you may no longer need code to be a programmer, **you still need expertise**. A good part of that expertise is unglamorous: knowing your way around a terminal. Like a handyman who keeps a screwdriver next to their power tools, every developer needs command-line fundamentals. Pipes, files and text streams have lasted decades because they are composable and universal.
-
-They are also what LLMs rely on: the terminal is the oldest tool-use interface we have, and Rémi Louf's talk [AI needs its Unix moment](https://www.youtube.com/watch?v=AFUww-Df0C4) even argues for treating LLMs as command-line tools, a path I find promising. **A house still needs solid foundations, and those are the modern CLI.** I assume that is why [OpenAI acquired Astral](https://www.bloomberg.com/news/articles/2026-03-19/openai-to-acquire-python-startup-astral-expanding-push-into-coding), the company behind uv and Ruff, to build the tooling around Codex.
-
-Here are the tools that make my workflow smoother, with Claude Code at the end.
+AI coding is here to stay, and I love it. But the terminal is the oldest tool-use interface we have, and it is the one coding agents rely on. Rémi Louf's talk [AI needs its Unix moment](https://www.youtube.com/watch?v=AFUww-Df0C4) even argues for treating LLMs as command-line tools. So knowing your way around it still pays off. Here is what I use.
 
 ## Terminal emulators
 
